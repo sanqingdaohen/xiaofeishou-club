@@ -1,0 +1,10 @@
+pyautogui>=0.9.54          # 模拟鼠标/键盘（Windows 原生，Linux 需 X11）
+python3-xlib>=0.2.5; sys_platform == "linux"   # Linux 下 pyautogui 的依赖
+pywinctl>=0.4.0            # 跨平台窗口查找/激活（Windows + Linux X11）
+mss>=9.0                   # 高速截屏（跨平台）
+opencv-python>=4.8.0       # 模板匹配定位图标/按钮
+rapidocr-onnxruntime>=1.3.0  # 中文 OCR
+Pillow>=10.0               # 图像处理
+numpy>=1.24
+pandas>=2.0                # 数据整理
+openpyxl>=3.1              # Excel 输出
